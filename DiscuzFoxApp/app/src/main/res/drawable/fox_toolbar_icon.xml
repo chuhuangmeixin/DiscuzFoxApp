@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Simplified fox icon for toolbar -->
+    <path android:fillColor="#E65100" android:pathData="M4,2 L8,8 L6,10 Z" />
+    <path android:fillColor="#E65100" android:pathData="M20,2 L16,8 L18,10 Z" />
+    <path android:fillColor="#FF9800" android:pathData="M6,8 Q12,4 18,8 L18,16 Q12,20 6,16 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M9,10 Q12,8 15,10 L15,16 Q12,18 9,16 Z" />
+    <path android:fillColor="#212121" android:pathData="M10,11 Q11,10 12,11 L11,12 Z" />
+    <path android:fillColor="#212121" android:pathData="M14,11 Q13,10 12,11 L13,12 Z" />
+    <path android:fillColor="#3E2723" android:pathData="M11,13.5 L12,14 L13,13.5 Z" />
+</vector>

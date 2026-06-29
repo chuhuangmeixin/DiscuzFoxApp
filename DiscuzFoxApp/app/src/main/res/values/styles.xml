@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="FoxTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/fox_primary</item>
+        <item name="colorPrimaryDark">@color/fox_primary_dark</item>
+        <item name="colorAccent">@color/fox_accent</item>
+        <item name="android:statusBarColor">@color/fox_status_bar</item>
+        <item name="android:windowBackground">@color/fox_cream</item>
+        <item name="android:navigationBarColor">@color/fox_primary_dark</item>
+    </style>
+
+    <style name="FoxTheme.Splash" parent="FoxTheme">
+        <item name="android:windowBackground">@color/fox_splash_bg</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+
+    <style name="FoxTheme.Toolbar" parent="Widget.MaterialComponents.Toolbar">
+        <item name="android:background">@color/fox_toolbar_bg</item>
+        <item name="titleTextColor">@color/fox_white</item>
+        <item name="subtitleTextColor">@color/fox_light_orange</item>
+    </style>
+
+    <style name="FoxProgressBar" parent="Widget.AppCompat.ProgressBar.Horizontal">
+        <item name="android:progressTint">@color/fox_progress</item>
+        <item name="android:indeterminateTint">@color/fox_progress</item>
+    </style>
+</resources>

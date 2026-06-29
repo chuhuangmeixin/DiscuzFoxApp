@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fox Forum</string>
+    <string name="loading">Loading...</string>
+    <string name="error_network">Network connection error</string>
+    <string name="retry">Retry</string>
+    <string name="title_discuz">Discuz! X3.5</string>
+    <string name="welcome_message">Welcome to Fox Forum</string>
+    <string name="server_manager">Server Manager</string>
+    <string name="hint_server_url">Enter server address (e.g. 192.168.1.66 or bbs.example.com)</string>
+    <string name="connect">Connect</string>
+    <string name="history_servers">History</string>
+    <string name="no_history_hint">No history yet. Enter a server address above to get started.</string>
+    <string name="clear_all">Clear All</string>
+    <string name="clear_history_title">Clear History</string>
+    <string name="clear_history_message">Are you sure you want to clear all saved server addresses?</string>
+    <string name="confirm">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="switch_server">Switch Server</string>
+    <string name="home">Home</string>
+    <string name="delete">Delete</string>
+</resources>

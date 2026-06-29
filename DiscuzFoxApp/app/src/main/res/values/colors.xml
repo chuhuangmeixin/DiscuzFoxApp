@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fox Theme Colors -->
+    <color name="fox_primary">#E65100</color>
+    <color name="fox_primary_dark">#BF360C</color>
+    <color name="fox_primary_variant">#FF6D00</color>
+    <color name="fox_accent">#FF8F00</color>
+    <color name="fox_orange">#FF9800</color>
+    <color name="fox_light_orange">#FFB74D</color>
+    <color name="fox_cream">#FFF3E0</color>
+    <color name="fox_white">#FFFFFF</color>
+    <color name="fox_text_primary">#212121</color>
+    <color name="fox_text_secondary">#757575</color>
+    <color name="fox_toolbar_bg">#E65100</color>
+    <color name="fox_status_bar">#BF360C</color>
+    <color name="fox_progress">#FF6D00</color>
+    <color name="fox_splash_bg">#E65100</color>
+    <color name="fox_nav_bg">#3E2723</color>
+    <color name="fox_divider">#FFCC80</color>
+</resources>

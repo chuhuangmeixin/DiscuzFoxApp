@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Fox foreground for adaptive icon -->
+    <path android:fillColor="#BF360C" android:pathData="M18,10 L30,32 L24,38 Z" />
+    <path android:fillColor="#BF360C" android:pathData="M90,10 L78,32 L84,38 Z" />
+    <path android:fillColor="#FFB74D" android:pathData="M22,14 L29,30 L26,34 Z" />
+    <path android:fillColor="#FFB74D" android:pathData="M86,14 L79,30 L82,34 Z" />
+    <path android:fillColor="#FF9800" android:pathData="M24,30 Q54,18 84,30 L88,72 Q54,90 20,72 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M36,40 Q54,32 72,40 L76,76 Q54,88 32,76 Z" />
+    <path android:fillColor="#212121" android:pathData="M42,44 Q48,40 50,46 L46,50 Z" />
+    <path android:fillColor="#212121" android:pathData="M66,44 Q60,40 58,46 L62,50 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M44,44 L45,45.5 L44,46 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M64,44 L63,45.5 L64,46 Z" />
+    <path android:fillColor="#3E2723" android:pathData="M51,56 L54,60 L57,56 Q54,54 51,56 Z" />
+    <path android:fillColor="#00000000" android:strokeColor="#3E2723" android:strokeWidth="1.2" android:pathData="M54,60 Q48,66 40,64" />
+    <path android:fillColor="#00000000" android:strokeColor="#3E2723" android:strokeWidth="1.2" android:pathData="M54,60 Q60,66 68,64" />
+</vector>
